@@ -1,0 +1,11 @@
+<h1>Контакты</h1>
+<a href="{% url 'contact_create' %}">Добавить контакт</a>
+<ul>
+  {% for contact in contacts %}
+    <li>
+      <a href="{% url 'contact_detail' contact.id %}">
+        {{ contact.last_name }} {{ contact.first_name }}
+      </a>
+    </li>
+  {% endfor %}
+</ul>
